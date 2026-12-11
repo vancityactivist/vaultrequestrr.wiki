@@ -14,7 +14,7 @@ All interaction happens through Discord slash commands.
 | `/quota` | Show your remaining request quota and when it resets |
 | `/myrequests` | List your recent requests and their current status |
 | `/linkstatus` | Show which Seerr account you're linked to |
-| `/unlink` | Remove your link (you'll be asked again on the next request) |
+| `/unlink` | Remove your link (you'll be asked to sign in with Plex again on your next command) |
 
 ## Admin commands
 
@@ -27,4 +27,4 @@ Admin access is gated by the configured approver list (`ADMIN_DISCORD_IDS` or th
 ## Notes
 
 - Slash commands register instantly when `DISCORD_GUILD_ID` is set; global registration (blank guild id) can take up to an hour.
-- On a user's **first** request the bot asks for their Plex username/email — see [[Account Linking]].
+- On a user's **first** command the bot asks them to sign in with Plex — see [[Account Linking]].

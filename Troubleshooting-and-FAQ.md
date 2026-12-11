@@ -5,9 +5,17 @@
 - Set `DISCORD_GUILD_ID` to your server's id — commands then register **instantly**. Without it, global registration can take up to an hour.
 - Make sure the bot was invited with both the `applications.commands` and `bot` scopes.
 
-## Linking fails: "no matching Seerr user"
+## Linking: "Your Plex account doesn't have a Seerr account yet"
 
-The Plex username/email entered must match an **existing** Seerr user. If the user has never signed into Seerr, their account may not be imported yet — have them log into Seerr once with Plex, then retry. See [[Account Linking]].
+The Plex account the user signed in with must belong to an **existing** Seerr user. If they have never signed into Seerr, their account may not be imported yet: have them log into Seerr once with Plex, then press **I've signed in** again. See [[Account Linking]].
+
+## Linking: "Plex hasn't confirmed your sign-in yet"
+
+The user pressed **I've signed in** before approving VaultRequestrr on Plex's page. Click **Sign in with Plex**, approve, then press the button again. The prompt expires after 10 minutes; run the command again for a new one.
+
+## Linking: "That Plex account is already linked to a different Discord account"
+
+Each Seerr account can be linked to only one Discord account. If the user changed Discord accounts, unlink the old one on the dashboard **Links** page, then have them sign in again.
 
 ## Requests land as the wrong user / quotas not applied
 

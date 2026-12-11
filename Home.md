@@ -6,7 +6,7 @@ A Discord bot for requesting movies and TV shows through [Seerr](https://github.
 
 Tools like [requestrr](https://github.com/thomst08/requestrr) attribute a request to the right Seerr user by matching a Discord ID that an **admin** has to hand-enter into each Seerr user's notification settings. After the Overseerr → Seerr migration those IDs are typically empty, so every request falls through to a single default user (or fails) and per-user quotas stop working.
 
-VaultRequestrr fixes this without any admin busywork: the first time a user requests something, the bot asks for their Plex username/email, resolves it to a Seerr user, remembers the link, and from then on submits every request as that user. See [[Account Linking]] for details.
+VaultRequestrr fixes this without any admin busywork: the first time a user requests something, the bot asks them to **sign in with Plex**, resolves that verified Plex account to its Seerr user, remembers the link, and from then on submits every request as that user. See [[Account Linking]] for details.
 
 ## Feature highlights
 
